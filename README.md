@@ -1,0 +1,2 @@
+# Genomic-Insight-Engine-Biomarker-Discovery-Disease-Analysis-using-Machine-Learning
+A powerful bioinformatics and machine learning pipeline designed to analyze genomic datasets, identify potential biomarkers, and uncover disease patterns. This project integrates data preprocessing, feature selection, clustering, and predictive modeling to enable advanced genomic insights and support precision medicine research.
